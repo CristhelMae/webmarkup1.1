@@ -1,0 +1,9 @@
+Student name: Cristhe Solomon
+
+Student number: 739476
+
+Student class: IT1B
+
+GitHub Repository: [Your GitHub URL]
+
+GitHub Pages URL: [Your GitHub Pages URL]
